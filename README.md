@@ -7,7 +7,7 @@ Product analyst at **Treebo Hotels** in Bangalore, moving into product managemen
 - 🎙️ **Voice AI for hotel reservations.** Took a voice agent from idea to production: product spec, vendor evaluation, architecture, demo flows, and a real-time audio bridge between the telephony provider and the speech platform.
 - 📊 **Product analytics from scratch.** Set up event tracking and dashboards (Mixpanel, Clarity, Metabase, Segment) across web, app, WhatsApp and the hotel PMS, and turned them into recurring insight reports for leadership.
 - 🤖 **AI + automation.** A RAG bot that answers internal team questions, an AI check-in/check-out assistant with usage tracking, and n8n / Apps Script workflows that replace manual reporting.
-- 🚀 **Launches.** Acted as PM for our largest product pod and ran the go-to-market for a loyalty program.
+- 🚀 **Launches.** Acted as PM for our product pod and ran the go-to-market for a loyalty program.
 
 **Side projects**
 
